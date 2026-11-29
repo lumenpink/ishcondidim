@@ -1,0 +1,13 @@
+{
+  "abstract": "Projeto ishcondidim governado conforme a norma técnica GOST v3.0.",
+  "schema_version": 1,
+  "site_type": "binary",
+  "slug": "ishcondidim",
+  "summary": "Módulo ishcondidim do ecossistema Gosplan",
+  "tagline": "Repositório ishcondidim",
+  "tags": [
+    "gost",
+    "tulipa"
+  ],
+  "title": "ishcondidim"
+}
