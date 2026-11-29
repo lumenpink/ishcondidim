@@ -1,2 +1,7 @@
+forge = forgejo
+forgejo_url = https://gambi.2lp.in
+primary_forge_domain = gambi.2lp.in
 agent_md_url = https://gist.githubusercontent.com/lumenpink/ebaded4f8bfb956346c28b64f48754fb/raw/c48a2f9cfb4fd73dcb944c4e47a5b17b8f3a3a2e/AGENTS.md
 agent_var_lang = english
+mirrors = codeberg,github
+mirror_owner = lumenpink
